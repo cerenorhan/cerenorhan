@@ -4,7 +4,7 @@
 
 I am a postdoctoral researcher working at the intersection of **molecular biology, genomics, bioinformatics, and precision medicine**.
 
-My research focuses on integrating experimental biology with computational approaches to study **rare diseases, cancer, population-specific genomic variation, transcriptomics, and long-read sequencing**.
+My research focuses on integrating experimental biology with computational approaches to study **rare diseases, cancer, population-specific genomic variation, transcriptomics, cardiovascular molecular biology, and long-read sequencing**.
 
 I am particularly interested in developing reproducible workflows that connect:
 
@@ -23,6 +23,8 @@ I am particularly interested in developing reproducible workflows that connect:
 * Population genomics
 * African and underrepresented population genomics
 * Multi-omics integration
+* Cardiovascular molecular biology and genetic epidemiology
+* Statistical modelling of clinical and molecular phenotypes
 * Biomedical machine learning
 * Reproducible computational research
 
@@ -37,6 +39,10 @@ Developing and validating targeted **Oxford Nanopore sequencing** workflows for 
 ### Cancer Genomics & Precision Oncology
 
 Integrating clinical, molecular, genomic, and transcriptomic data to investigate cancer biology and develop computational approaches for precision medicine.
+
+### Cardiovascular Molecular Biology & Statistical Genomics
+
+Investigating associations between KCNH2 genetic variation, hERG isoform expression, and ventricular repolarisation in coronary artery disease through integrated clinical, molecular, and statistical approaches.
 
 ### Population Genomics
 
@@ -68,6 +74,31 @@ The repository includes:
 * Technical reproducibility analyses
 * Publication-derived datasets and figures
 
+### hERG-CAD Repolarization
+
+[`hERG-CAD-Repolarization`](https://github.com/cerenorhan/hERG-CAD-Repolarization)
+
+A reproducible R-based analytical framework investigating the KCNH2 K897T polymorphism, peripheral leukocyte hERG1a/hERG1b expression, and ventricular repolarisation in coronary artery disease (CAD).
+
+The workflow includes:
+
+* Clinical, electrocardiographic, genotype, and gene expression quality control
+* Hardy–Weinberg equilibrium and genetic association analyses
+* Differential hERG isoform expression
+* Isoform balance and dispersion analyses
+* Genotype–expression association analyses
+* QT/QTc phenotype analyses and correction-method comparisons
+* Integrated multivariable regression models
+* CAD-dependent molecular interaction models
+* Sensitivity and robustness analyses
+* Bootstrap-based internal validation
+* Publication-oriented figure-generation workflows
+* Docker-based computational environment and R package version management
+
+The repository contains 125 R scripts covering data preprocessing, statistical analyses, shared analytical functions, and individual figure generation.
+
+Original and processed participant-level datasets are not publicly distributed due to patient confidentiality.
+
 ### Breast Cancer Fuzzy-ML Reproducibility Framework
 
 [`bc-fuzzy-ml-repro`](https://github.com/cerenorhan/bc-fuzzy-ml-repro)
@@ -93,7 +124,7 @@ The workflow includes:
 
 **Languages & Environment**
 
-`Python` · `R` · `Bash` · `Linux`
+`Python` · `R` · `Bash` · `Linux` · `Docker` · `renv`
 
 **Genomics**
 
@@ -106,6 +137,10 @@ The workflow includes:
 **Data Science & Machine Learning**
 
 `pandas` · `NumPy` · `scikit-learn` · `XGBoost` · `SHAP`
+
+**Statistical Modelling & Genetic Epidemiology**
+
+`Multivariable regression` · `Interaction analysis` · `Firth logistic regression` · `Robust regression` · `Bootstrap validation` · `Genetic association analysis` · `Sensitivity analysis`
 
 **Quality Control**
 
